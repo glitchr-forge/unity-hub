@@ -13,8 +13,8 @@ namespace ForgeHub.Editor
     /// </summary>
     public static class ForgeHubLauncher
     {
-        public const string DownloadUrl = "https://github.com/glitchr-studio/unity-hub/releases/latest";
-        public const string DocumentationUrl = "https://github.com/glitchr-studio/unity-hub#readme";
+        public const string DownloadUrl = "https://glitchr-studio.github.io/hub/";
+        public const string DocumentationUrl = "https://glitchr-studio.github.io/hub/";
         const string LocatedKey = "ForgeHub.AppPath";
 
         /// <summary>Where the app may be, in the order looked at: the place chosen by hand first.</summary>
