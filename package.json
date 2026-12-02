@@ -1,0 +1,24 @@
+{
+  "name": "io.glitchr.forgehub",
+  "displayName": "Forge Hub",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "description": "Forge Hub in the Unity editor: Tools > Forge Hub opens the free desktop app for macOS, Windows and Linux, or its download page when it is not installed. Forge Hub keeps your Unity projects, editors, packages from every Forge store and their licences in one app: every project in one list with tags and pictures, editors found and installed, new projects from templates with their tools, packages installed without opening Unity. Free and open source (MIT).",
+  "keywords": [
+    "hub",
+    "projects",
+    "editors",
+    "packages",
+    "licences",
+    "forge"
+  ],
+  "author": {
+    "name": "Glitch Art, SARL",
+    "email": "support@glitchr.io",
+    "url": "https://glitchr.io"
+  },
+  "license": "MIT",
+  "documentationUrl": "https://github.com/glitchr-studio/unity-hub#readme",
+  "licensesUrl": "https://github.com/glitchr-studio/unity-hub/blob/main/LICENSE",
+  "dependencies": {}
+}
