@@ -3,7 +3,7 @@
  "second": "Hub",
  "join": false,
  "tagline": "Free for macOS · Linux · Windows",
- "icon": "Forge_HUB_Icon_sprite.png",
+ "icon": "Forge_HUB_Icon_large.png",
  "gradient": [
   "#ffe9a0",
   "#fdaf1a",
@@ -21,21 +21,22 @@
   "#160204"
  ],
  "file": "Forge Hub",
- "logoScale": 1.0,
+ "logoScale": 1.35,
  "twoLines": false,
  "iconTagline": false,
- "iconBox": [
-  48,
-  72,
-  93
- ],
- "iconTwoLines": true,
- "pixel": true,
+ "iconTwoLines": false,
+ "pixel": false,
  "logoGradient": [
   "#fdaf1a",
   "#f46805",
   "#b13003"
  ],
  "logoWidth": 600,
- "markHeight": 195
+ "markHeight": 260,
+ "iconLine": [
+  57,
+  80,
+  141,
+  112
+ ]
 }
