@@ -33,10 +33,10 @@
  ],
  "logoWidth": 600,
  "markHeight": 256,
- "iconMark": "Forge_HUB_Icon_32.png",
+ "iconMark": "Forge_HUB_Icon_icon.png",
  "iconBox": [
-  47,
-  52,
-  91
+  55,
+  75,
+  106
  ]
 }
