@@ -24,7 +24,7 @@
  "logoScale": 1.35,
  "twoLines": false,
  "iconTagline": false,
- "iconTwoLines": false,
+ "iconTwoLines": true,
  "pixel": true,
  "logoGradient": [
   "#fdaf1a",
@@ -33,10 +33,10 @@
  ],
  "logoWidth": 600,
  "markHeight": 256,
- "iconLine": [
-  66,
-  95,
-  154,
-  107
+ "iconMark": "Forge_HUB_Icon_32.png",
+ "iconBox": [
+  47,
+  52,
+  91
  ]
 }
