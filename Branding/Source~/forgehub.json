@@ -3,11 +3,11 @@
  "second": "Hub",
  "join": false,
  "tagline": "Free for macOS · Linux · Windows",
- "icon": "Forge_Hub_sprite.png",
+ "icon": "Forge_HUB_Icon_sprite.png",
  "gradient": [
-  "#9ff7ee",
-  "#3fe0d2",
-  "#1fb0b8"
+  "#ffe9a0",
+  "#fdaf1a",
+  "#f46805"
  ],
  "summary": [
   "Your Unity projects, editors, packages",
@@ -17,25 +17,25 @@
  "packageName": "Forge Hub - Unity Projects, Editors, Packages and Licences (Free)",
  "summaryText": "Forge Hub is the free desktop app for macOS, Windows and Linux, opened from the Unity editor: your Unity projects and editors, packages from every Forge store and their licences, in one app.",
  "background": [
-  "#0f4a52",
-  "#04171b"
+  "#4a0a0f",
+  "#160204"
  ],
  "file": "Forge Hub",
- "logoScale": 1.1,
+ "logoScale": 1.0,
  "twoLines": false,
  "iconTagline": false,
  "iconBox": [
-  49,
-  66,
-  91
+  48,
+  72,
+  93
  ],
  "iconTwoLines": true,
  "pixel": true,
  "logoGradient": [
-  "#22c4b4",
-  "#159aa6",
-  "#127f96"
+  "#fdaf1a",
+  "#f46805",
+  "#b13003"
  ],
  "logoWidth": 600,
- "markHeight": 216
+ "markHeight": 195
 }
