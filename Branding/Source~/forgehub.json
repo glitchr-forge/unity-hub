@@ -33,22 +33,10 @@
  ],
  "logoWidth": 600,
  "markHeight": 256,
- "iconMark": "Forge_HUB_Icon_icon.png",
  "iconBox": [
-  53,
+  49,
   64,
-  97
+  93
  ],
- "iconPixelName": [
-  "Forge",
-  "HUB",
-  3,
-  97,
-  0
- ],
- "iconPixelGradient": [
-  "#fdb52a",
-  "#fda829",
-  "#f78a1e"
- ]
+ "iconMarkHeight": 82
 }
