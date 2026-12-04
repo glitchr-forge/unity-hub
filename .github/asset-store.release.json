@@ -1,0 +1,18 @@
+{
+  "name": "Forge Hub",
+  "fileName": "ForgeHub-{version}",
+  "format": "unitypackage",
+  "packages": [
+    {
+      "name": "io.glitchr.forgehub",
+      "mode": "raw"
+    }
+  ],
+  "exclude": [
+    "*.psd",
+    "/Branding/",
+    "*.release.json"
+  ],
+  "assetStoreNaming": true,
+  "toolkit": "optional"
+}
