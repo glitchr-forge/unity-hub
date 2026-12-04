@@ -3,7 +3,7 @@
  "second": "Hub",
  "join": false,
  "tagline": "Free for macOS · Linux · Windows",
- "icon": "Forge_HUB_Steel.png",
+ "icon": "Forge_Store_anvil.png",
  "gradient": [
   "#c4cde3",
   "#949fbf",
@@ -21,7 +21,7 @@
   "#0c0e1a"
  ],
  "file": "Forge Hub",
- "logoScale": 1.35,
+ "logoScale": 1.1,
  "twoLines": false,
  "iconTagline": false,
  "iconTwoLines": true,
@@ -32,11 +32,11 @@
   "#7b88a8"
  ],
  "logoWidth": 600,
- "markHeight": 256,
+ "markHeight": 198,
  "iconBox": [
   49,
-  64,
-  93
+  66,
+  91
  ],
- "iconMarkHeight": 80
+ "nameSize": 87.8
 }
